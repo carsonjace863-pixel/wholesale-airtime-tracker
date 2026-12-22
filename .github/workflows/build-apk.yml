@@ -1,5 +1,5 @@
 
-name: Build Airtime Tracker APK
+name: Build MY Airtime Tracker APK
 
 on:
   workflow_dispatch:
